@@ -15,20 +15,20 @@ body{
 }
 label{
     display:block;
-    margin-buttom:5px;
+    margin-bottom:5px;
     color:#242723
 }
 .input-group{
-    margin-buttom:15px;
+    margin-bottom:15px;
 }
 input[type="text"]{
     width:calc(100%-20px);
-    border:1px solid #0e0b0b
+    border:1px solid #0e0b0b;
     border-radius: 25px;
 }
 h1{
     color:#242723
 }
 .button-group{
-    text-color:#242723
-}
+    color:#242723;
+} 
